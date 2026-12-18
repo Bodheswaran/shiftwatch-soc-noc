@@ -506,3 +506,9 @@ shiftwatch-soc-noc/
 ```
 
 **License & Authorized Lab Disclaimer:** Released under the [MIT License](LICENSE). ShiftWatch SOC/NOC is designed strictly for authorized home-lab environments, defensive monitoring practice, and L1 SOC/NOC analyst interview preparation. Only probe hosts and networks you own or have explicit permission to test.
+
+---
+
+## Author & AI-Assisted Development
+Designed, directed, verified, and tested in a Windows 11 + Kali Linux lab by **Bodheswaran S**.
+Architecture reviews, scaffolding, and documentation drafts were assisted by AI tools (**Gemini** and **Google Antigravity**), with all code, rules, unit tests, and live VM outputs reviewed and validated manually.
