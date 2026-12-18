@@ -1,0 +1,8 @@
+{
+  "description": "Approved open TCP ports per host for ShiftWatch drift detection.",
+  "default_ports": [135, 139, 445],
+  "hosts": {
+    "127.0.0.1": [135, 139, 445]
+  },
+  "high_risk_ports": [23, 445, 3389, 8080]
+}

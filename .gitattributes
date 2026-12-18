@@ -1,0 +1,10 @@
+# Preserve LF line endings on SHA-256-hashed configs & evidence so checksums match on Windows and Kali Linux.
+* text=auto
+baseline.json text eol=lf
+maintenance.json text eol=lf
+.hashes.json text eol=lf
+reports/compliance_evidence.json text eol=lf
+reports/compliance_evidence.json.sha256 text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

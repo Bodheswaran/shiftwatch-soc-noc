@@ -1,0 +1,8 @@
+{
+  "algorithm": "sha256",
+  "generated_utc": "2026-12-17T12:52:23Z",
+  "files": {
+    "baseline.json": "ab00fe36536a14e571978897ed6a51646a1fda93cf720212deef1059db152656",
+    "maintenance.json": "7a79ee8eaca31c981cf48ff75b49b03ccc72d7d49b9bb9cd8783e57d011a2ba8"
+  }
+}
